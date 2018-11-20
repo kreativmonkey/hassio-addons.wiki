@@ -1,0 +1,1 @@
+This add-on is for Hass.io (Homeassistant).
